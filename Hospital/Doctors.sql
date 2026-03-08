@@ -29,6 +29,83 @@ VALUES (
         'john@gmail.com',
         12,
         2
+    ),
+    (
+        2,
+        'Sarah',
+        'Smith',
+        'Cardiology',
+        '9876543210',
+        'sarah@gmail.com',
+        5,
+        6
+    ),
+    (
+        3,
+        'Michael',
+        'Brown',
+        'Neurology',
+        '9123456789',
+        'michael@gmail.com',
+        8,
+        4
+    ),
+    (
+        4,
+        'Emma',
+        'Wilson',
+        'Orthopedics',
+        '9988776655',
+        'emma@gmail.com',
+        3,
+        7
+    ),
+    (
+        5,
+        'David',
+        'Taylor',
+        'Dermatology',
+        '9012345678',
+        'david@gmail.com',
+        6,
+        3
     );
+-- Clauses in SQL
+--SELECT
 SELECT *
+FROM doctors;
+-- FROM
+SELECT FName
+FROM doctors;
+-- WHERE
+SELECT FNAME
 FROM doctors
+WHERE Experience > 3;
+-- GROUP BY
+SELECT Specialisation,
+    COUNT(*) AS TotalDoctors
+FROM Doctors
+GROUP BY Specialisation;
+;
+-- HAVING
+SELECT Dept_ID,
+    COUNT(*) AS TotalDoctors
+FROM Doctors
+GROUP BY Dept_ID
+HAVING COUNT(*) >= 1;
+-- ORDER BY
+SELECT FName,
+    Experience
+FROM Doctors
+ORDER BY Experience ASC;
+-- LIMIT
+SELECT FNAME
+FROM doctors
+WHERE Experience > 3
+LIMIT 2;
+-- OFFSET
+SELECT FName,
+    Experience
+FROM Doctors
+ORDER BY Experience DESC
+LIMIT 2 OFFSET 2;
