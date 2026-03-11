@@ -72,7 +72,7 @@ VALUES (
     );
 -- Clauses in SQL
 --SELECT
-SELECT *
+SELET * C
 FROM doctors;
 -- FROM
 SELECT FName
@@ -129,3 +129,7 @@ SELECT FName
 FROM doctors
 WHERE id IS NOT NULL;
 -- Aggregate Functions
+SELECT Count(id)
+from doctors;
+Select SUM(Dept_ID)
+from doctors;
