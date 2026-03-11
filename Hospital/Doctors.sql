@@ -109,3 +109,23 @@ SELECT FName,
 FROM Doctors
 ORDER BY Experience DESC
 LIMIT 2 OFFSET 2;
+-- Filtering and Logical operation
+SELECT FNAME
+FROM doctors
+WHERE Specialisation = 'Cancer'
+    OR Specialisation = 'Neurology';
+SELECT id
+FROM doctors
+WHERE FName = "John"
+    AND Specialisation = "Cancer";
+SELECT FNAME
+FROM doctors
+WHERE Dept_ID BETWEEN 1 and 10;
+SELECT FName,
+    LName
+FROM doctors
+WHERE Specialisation IN ("Cancer", "Neurology");
+SELECT FName
+FROM doctors
+WHERE id IS NOT NULL;
+-- Aggregate Functions
