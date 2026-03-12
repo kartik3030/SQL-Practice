@@ -72,7 +72,7 @@ VALUES (
     );
 -- Clauses in SQL
 --SELECT
-SELET * C
+SELECT *
 FROM doctors;
 -- FROM
 SELECT FName
@@ -133,3 +133,35 @@ SELECT Count(id)
 from doctors;
 Select SUM(Dept_ID)
 from doctors;
+--Data Manipulation Language
+-- insert
+INSERT into doctors(
+        id,
+        FName,
+        LName,
+        Specialisation,
+        Phone,
+        Email,
+        Dept_ID,
+        Experience
+    )
+VALUES (
+        7,
+        "Chetan",
+        "Gupta",
+        "Eyes",
+        "1223234462",
+        "chetan@gmail.com",
+        12,
+        7
+    );
+-- ,update
+UPDATE doctors
+SET LName = "Aggarwal"
+WHERE id = 7
+    AND FName = "Chetan";
+-- ,delete
+DELETE FROM doctors
+WHERE id = 7;
+SELECT *
+FROM doctors;
