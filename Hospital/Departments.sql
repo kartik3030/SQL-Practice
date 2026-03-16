@@ -185,3 +185,11 @@ UNION
 SELECT *
 FROM department as dept
     RIGHT JOIN doctors as doc ON dept.id = doc.Dept_ID;
+-- Union
+-- Union helps in combining the comman data from both tables
+-- Union ALL : it doesnt remove duplicate
+SELECT id
+FROM doctors
+UNION
+SELECT id
+FROM department;
